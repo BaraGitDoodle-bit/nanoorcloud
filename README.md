@@ -56,8 +56,8 @@ Day 6 verification: npm test 86/86 PASS, npm run build PASS, headless-Chrome UI 
 
 Day 7 verification: npm test 86/86 PASS, npm run build PASS (dist JS
 394.54 kB), headless-Chrome UI check 69/69 PASS, clean-profile test
-19/19 PASS, 0 unexpected errors. Deploy prep done (firebase.json +
-.firebaserc); the deploy itself is waiting on the Firebase CLI login.
+19/19 PASS, 0 unexpected errors. Deployed to Firebase Hosting:
+https://offrecord-4161f.web.app/ (live).
 
 See `SUBMIT_PACK.md` for the Devpost text and `VIDEO_SCRIPT.md` for the
 demo video plan. Full 9-day plan: `Routewise_Product_Spec_and_9-Day_Build_Plan.md`
@@ -65,14 +65,21 @@ in the project root (one level up).
 
 ## Screenshots
 
-TODO — add after the first hosted deploy (Day 7; the deploy itself is
-waiting on the Firebase CLI login, so the hosted URL is still pending).
+Live demo: https://offrecord-4161f.web.app/
+
+![NanoOrCloud on desktop (1280x800)](docs/screenshots/desktop-1280.png)
+
+![NanoOrCloud on mobile (390x844)](docs/screenshots/mobile-390.png)
+
+Screenshots captured during the headless-Chrome verification on 21 Nov
+2026; in a browser without Gemini Nano the app runs cloud-only and
+points to the sample report.
 
 ## Try it out
 
-Hosted URL: pending — the Firebase Hosting deploy (Day 7) is waiting on
-the Firebase CLI login. Until then, run it locally (`npm run dev`) or
-open the sample report in the app, which needs no model and no login.
+Hosted URL: https://offrecord-4161f.web.app/ — no login needed; open the
+sample report in the app, which works with no model and no login. To run
+it locally: `npm run dev`.
 
 ## Requirements
 
